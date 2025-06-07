@@ -5,39 +5,47 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>刘珅凯 | 个人主页</title>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.4.0/fonts/remixicon.css" rel="stylesheet">
   <style>
     body {
       margin: 0;
       font-family: 'Noto Sans SC', sans-serif;
-      background-color: #f4f4f4;
+      background-color: #eee;
       color: #333;
     }
     .navbar {
-      background-color: #ffffff;
-      border-bottom: 1px solid #e0e0e0;
+      background-color: #fff;
+      border-bottom: 1px solid #ddd;
       padding: 1em 2em;
       display: flex;
       justify-content: space-between;
       align-items: center;
     }
-    .navbar h1 {
-      margin: 0;
-      font-size: 1.5em;
+    .navbar .title {
+      font-weight: bold;
+      font-size: 1.2em;
+    }
+    .navbar .links a {
+      margin-left: 1.5em;
+      color: #007acc;
+      text-decoration: none;
+    }
+    .navbar .links i {
+      margin-right: 4px;
     }
     .main {
       display: flex;
       max-width: 1200px;
       margin: 2em auto;
       padding: 0 1em;
+      gap: 2em;
     }
     .sidebar {
-      width: 250px;
-      background-color: #fff;
-      border: 1px solid #ddd;
-      border-radius: 10px;
+      width: 280px;
+      background: #fff;
       padding: 1.5em;
-      margin-right: 2em;
-      flex-shrink: 0;
+      border-radius: 10px;
+      box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
     }
     .sidebar img {
       width: 100px;
@@ -50,20 +58,24 @@
       text-align: center;
       margin: 0.3em 0;
     }
+    .sidebar .stat {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 1em;
+      font-size: 0.9em;
+      color: #666;
+    }
     .content {
       flex: 1;
-      background-color: #fff;
-      border: 1px solid #ddd;
-      border-radius: 10px;
+      background: #fff;
       padding: 2em;
+      border-radius: 10px;
+      box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
     }
-    .content h2 {
-      margin-top: 0;
-    }
-    .links a {
-      margin-right: 10px;
-      text-decoration: none;
-      color: #007acc;
+    .banner img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 1.5em;
     }
     .tags {
       margin-top: 1em;
@@ -77,17 +89,49 @@
       margin: 0.2em;
       font-size: 0.9em;
     }
+    .contact a {
+      display: block;
+      margin: 0.4em 0;
+      text-decoration: none;
+      color: #007acc;
+    }
+    .rightbar {
+      width: 180px;
+    }
+    .category {
+      background: #fff;
+      padding: 1em;
+      border-radius: 10px;
+      font-size: 0.9em;
+      box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
+    }
+    .category ul {
+      list-style: none;
+      padding: 0;
+    }
+    .category li {
+      margin: 0.5em 0;
+    }
+    .category span {
+      background: #eee;
+      padding: 0.1em 0.4em;
+      font-size: 0.8em;
+      border-radius: 4px;
+      margin-left: 0.3em;
+    }
   </style>
 </head>
 <body>
   <div class="navbar">
-    <h1>刘珅凯的主页</h1>
+    <div class="title">
+      <img src="assets/cqu-logo.png" alt="CQU" height="24"> 重庆大学国家卓越工程师学院
+    </div>
     <div class="links">
       <a href="#">主页</a>
       <a href="#">时间轴</a>
       <a href="#">分类</a>
       <a href="#">标签</a>
-      <a href="https://github.com/QiuDi233" target="_blank">GitHub</a>
+      <a href="https://github.com/QiuDi233"><i class="ri-github-fill"></i>GitHub</a>
     </div>
   </div>
 
@@ -97,23 +141,29 @@
       <h2>刘珅凯</h2>
       <p>人工智能专业 · 本科生</p>
       <p>重庆大学 · 明月科创实验班</p>
-      <p>研究方向：AI · 机器人 · 控制系统</p>
+      <div class="stat">
+        <div>文章<br>12</div>
+        <div>分类<br>6</div>
+        <div>标签<br>18</div>
+      </div>
     </div>
 
     <div class="content">
+      <div class="banner">
+        <img src="assets/banner.jpg" alt="Banner">
+      </div>
       <h2>个人简介</h2>
       <p>
-        我是重庆大学国家卓越工程师学院明月科创实验班2022级本科生，主修人工智能方向。
-        目前聚焦于人工智能与机器人结合方向，研究控制系统与嵌入式智能决策，致力于AI算法在真实机器人平台中的落地。
+        我是重庆大学国家卓越工程师学院明月科创实验班2022级本科生，主修人工智能方向。主要研究人工智能与机器人结合方向，聚焦控制系统与嵌入式智能决策，致力于AI算法在真实机器人平台中的应用。
       </p>
 
       <h2>联系方式</h2>
-      <ul>
-        <li><a href="mailto:2323453274@qq.com">📬 邮箱</a></li>
-        <li><a href="../assets/Curriculum_Vitae.pdf" target="_blank">📄 简历</a></li>
-        <li><a href="../images/wechat.jpg" target="_blank">📱 微信二维码</a></li>
-        <li><a href="https://blog.csdn.net/qd1813100174" target="_blank">✍️ 博客</a></li>
-      </ul>
+      <div class="contact">
+        <a href="mailto:2323453274@qq.com">📬 邮箱</a>
+        <a href="assets/Curriculum_Vitae.pdf" target="_blank">📄 简历</a>
+        <a href="images/wechat.jpg" target="_blank">📱 微信二维码</a>
+        <a href="https://blog.csdn.net/qd1813100174" target="_blank">✍️ 博客</a>
+      </div>
 
       <div class="tags">
         <span>人工智能</span>
@@ -122,6 +172,19 @@
         <span>计算机视觉</span>
         <span>机器人</span>
         <span>科研训练</span>
+      </div>
+    </div>
+
+    <div class="rightbar">
+      <div class="category">
+        <h3>分类</h3>
+        <ul>
+          <li>About LSK <span>2</span></li>
+          <li>个人项目 <span>3</span></li>
+          <li>控制理论学习 <span>2</span></li>
+          <li>算法基础 <span>2</span></li>
+          <li>科研总结 <span>4</span></li>
+        </ul>
       </div>
     </div>
   </div>
