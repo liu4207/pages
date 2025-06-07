@@ -6,13 +6,34 @@
   <title>刘珅凯 | 个人主页</title>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/remixicon@3.4.0/fonts/remixicon.css" rel="stylesheet">
-  
+  <style>
+    body { margin: 0; font-family: 'Noto Sans SC', sans-serif; background-color: #f5f5f5; color: #333; }
+    .navbar { background-color: #fff; border-bottom: 1px solid #ddd; padding: 1em 2em; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 10; }
+    .navbar .title { font-weight: bold; font-size: 1.2em; cursor: pointer; display: flex; align-items: center; }
+    .navbar .title img { vertical-align: middle; margin-right: 8px; height: 28px; }
+    .navbar .links a { margin-left: 1.5em; color: #007acc; text-decoration: none; cursor: pointer; font-size: 1em; }
+    .main { display: flex; max-width: 1200px; margin: 2em auto; padding: 0 1em; gap: 2em; }
+    .sidebar { width: 280px; background: #fff; padding: 1.5em; border-radius: 10px; box-shadow: 0 0 6px rgba(0, 0, 0, 0.05); text-align: center; }
+    .sidebar img { width: 140px; height: 140px; object-fit: cover; border-radius: 50%; margin-bottom: 1em; }
+    .sidebar h2 { margin-bottom: 0.3em; }
+    .sidebar p { margin: 0.2em 0; color: #666; font-size: 0.95em; }
+    .sidebar .stat { display: flex; justify-content: space-around; font-size: 0.9em; color: #444; margin-top: 1.2em; }
+    .content { flex: 1; background: #fff; padding: 2em; border-radius: 10px; box-shadow: 0 0 6px rgba(0, 0, 0, 0.05); }
+    .tags { margin-top: 1em; display: flex; flex-wrap: wrap; }
+    .tags span { background: #e0f0ff; padding: 0.3em 0.6em; border-radius: 5px; margin: 0.2em; font-size: 0.9em; }
+    .contact a { display: inline-block; margin: 0.4em 0.6em 0.4em 0; text-decoration: none; color: #007acc; font-size: 0.95em; }
+    .rightbar { width: 200px; }
+    .category { background: #fff; padding: 1em; border-radius: 10px; font-size: 0.9em; box-shadow: 0 0 6px rgba(0, 0, 0, 0.05); }
+    .category ul { list-style: none; padding: 0; }
+    .category li { margin: 0.5em 0; display: flex; justify-content: space-between; }
+    .category span { background: #eee; padding: 0.1em 0.4em; font-size: 0.8em; border-radius: 4px; margin-left: 0.3em; }
     .post-list { margin-top: 2em; }
     .post { background: #fefefe; border-radius: 8px; padding: 1em 1.5em; margin-bottom: 1.5em; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
-    .post h3 { margin-top: 0; }
+    .post h3 { margin-top: 0; font-size: 1.1em; }
     .post h3 a { color: #007acc; text-decoration: none; }
     .post h3 a:hover { text-decoration: underline; }
     .post p { margin-bottom: 0.6em; line-height: 1.6em; font-size: 0.95em; color: #444; }
+</style>
   <script>
     function scrollToTop() {
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -46,38 +67,46 @@
       </div>
     </div>
 
-    
+    <div class="content">
       <h2>简历概览</h2>
       <p><strong>教育背景：</strong> 重庆大学国家卓越工程师学院 明月科创实验班人工智能专业（2022级）</p>
       <p><strong>项目经历：</strong></p>
       <ul>
-        <li><strong>重庆大学机甲大师战队：</strong> 独立开发五号机器人，熟练使用 Keil/VSCode，实现底盘、云台与传感器控制。</li>
-        <li><strong>深圳科创学院实习：</strong> ESP32 嵌入式开发、AI语音陪伴助手设计，担任产品经理并绘制完整PCB。</li>
-        <li><strong>人工智能实验室科研：</strong> 本地部署 DeepSeek、复现论文、开发重庆大学教学 Agent。</li>
+        <li><strong>RM战队：</strong> 独立开发五号机器人，调试底盘运动控制与传感器。</li>
+        <li><strong>ESP32实习项目：</strong> 开发AI语音助手，绘制PCB并担任产品经理。</li>
+        <li><strong>AI实验室：</strong> 本地部署大模型，复现论文并构建教学Agent。</li>
       </ul>
-      <p><strong>技能特长：</strong></p>
-      <ul>
-        <li>熟悉 C / Python / Matlab，掌握 FastGPT、ESP-IDF、STM32 嵌入式开发流程</li>
-        <li>具备 PCB 设计能力与实际制板经验</li>
-        <li>了解大语言模型与 NLP 应用，掌握 AI 产品工作流</li>
-      </ul>
-      <p><strong>语言与证书：</strong> 雅思 7.5（听力 8.5），大学英语四/六级优秀通过</p>
-      <p><strong>荣誉奖励：</strong> 重庆大学甲、乙、丙等奖学金，优秀学生干部、优秀共青团干部</p>
+      <p><strong>技能特长：</strong> 熟悉嵌入式、PCB、电控与AI系统融合；雅思7.5，英语能力优秀。</p>
+
+      <h2>联系方式</h2>
       <div class="contact">
         <a href="mailto:2323453274@qq.com">📬 邮箱</a>
         <a href="assets/Curriculum_Vitae.pdf" target="_blank">📄 简历</a>
-        <a href="assets/刘珅凯简历.pdf" target="_blank">📄 完整简历</a>
         <a href="images/wechat.jpg" target="_blank">📱 微信二维码</a>
         <a href="https://blog.csdn.net/qd1813100174" target="_blank">✍️ 博客</a>
       </div>
 
       <div class="tags">
-        <span>人工智能</span>
-        <span>控制系统</span>
-        <span>嵌入式</span>
-        <span>计算机视觉</span>
-        <span>机器人</span>
-        <span>科研训练</span>
+        <span>人工智能</span><span>控制系统</span><span>嵌入式</span><span>计算机视觉</span><span>机器人</span><span>科研训练</span>
+      </div>
+
+      <h2>最新文章</h2>
+      <div class="post-list">
+        <div class="post">
+          <h3><a href="#">从零开发机器人底盘控制系统：RM战队经验总结</a></h3>
+          <p><small>2024-06-01 · 个人项目</small></p>
+          <p>我在RM战队独立开发机器人底盘，完整实现运动控制、PID调参、编码器读取和传感器融合。</p>
+        </div>
+        <div class="post">
+          <h3><a href="#">ESP32语音助手项目实录：软硬件一体设计</a></h3>
+          <p><small>2024-07-15 · 实习经验</small></p>
+          <p>记录从语音助手构想到ESP-IDF开发、语音模块调试与PCB制板，完整产品落地过程。</p>
+        </div>
+        <div class="post">
+          <h3><a href="#">如何用大模型打造教学助手？FastGPT实战</a></h3>
+          <p><small>2025-03-10 · 人工智能</small></p>
+          <p>介绍使用FastGPT搭建问答系统和知识库，构建重庆大学教学场景智能Agent。</p>
+        </div>
       </div>
     </div>
 
@@ -91,23 +120,8 @@
           <li>算法基础 <span>2</span></li>
           <li>科研总结 <span>4</span></li>
         </ul>
-      <h2>最新文章</h2>
-<div class="post-list">
-  <div class="post">
-    <h3><a href="#">从零开发机器人底盘控制系统：RM战队经验总结</a></h3>
-    <p><small>2024-06-01 · 个人项目</small></p>
-    <p>本文详细介绍了我在 RM 战队中独立开发五号机器人底盘的全过程，涉及运动控制、PID调参、电控调试等内容。</p>
+      </div>
+    </div>
   </div>
-  <div class="post">
-    <h3><a href="#">ESP32语音助手项目实录：软硬件一体设计</a></h3>
-    <p><small>2024-07-15 · 实习经验</small></p>
-    <p>基于 ESP32 和 ESP-IDF 构建语音交互嵌入式系统，记录从用户需求到产品设计、实现与调试的完整开发过程。</p>
-  </div>
-  <div class="post">
-    <h3><a href="#">如何用大模型打造智能教学助手？FastGPT实战</a></h3>
-    <p><small>2025-03-10 · 人工智能</small></p>
-    <p>以 FastGPT 为核心，构建支持对话问答与知识库的教学 agent，展示 LLM 在教育领域的实践路径。</p>
-  </div>
-</div>
-
+</body>
 </html>
