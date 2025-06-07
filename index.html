@@ -2,26 +2,128 @@
 <html lang="zh">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>刘珅凯 | 个人主页</title>
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Noto Sans SC', sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    .navbar {
+      background-color: #ffffff;
+      border-bottom: 1px solid #e0e0e0;
+      padding: 1em 2em;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .navbar h1 {
+      margin: 0;
+      font-size: 1.5em;
+    }
+    .main {
+      display: flex;
+      max-width: 1200px;
+      margin: 2em auto;
+      padding: 0 1em;
+    }
+    .sidebar {
+      width: 250px;
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 1.5em;
+      margin-right: 2em;
+      flex-shrink: 0;
+    }
+    .sidebar img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 1em;
+    }
+    .sidebar h2, .sidebar p {
+      text-align: center;
+      margin: 0.3em 0;
+    }
+    .content {
+      flex: 1;
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 2em;
+    }
+    .content h2 {
+      margin-top: 0;
+    }
+    .links a {
+      margin-right: 10px;
+      text-decoration: none;
+      color: #007acc;
+    }
+    .tags {
+      margin-top: 1em;
+      display: flex;
+      flex-wrap: wrap;
+    }
+    .tags span {
+      background: #e0f0ff;
+      padding: 0.3em 0.6em;
+      border-radius: 5px;
+      margin: 0.2em;
+      font-size: 0.9em;
+    }
+  </style>
 </head>
 <body>
-  <div class="container">
-    <h1>刘珅凯</h1>
-    <p>人工智能专业 · 2022级本科生</p>
-    <p>重庆大学 · 国家卓越工程师学院 · 明月科创实验班</p>
-
-    <p class="desc">研究方向：人工智能 · 机器人 · 控制系统</p>
-
+  <div class="navbar">
+    <h1>刘珅凯的主页</h1>
     <div class="links">
-      <a href="assets/Curriculum_Vitae.pdf" target="_blank">📄 简历</a>
-      <a href="https://github.com/QiuDi233" target="_blank">💻 GitHub</a>
-      <a href="https://blog.csdn.net/qd1813100174" target="_blank">✍️ 博客</a>
-      <a href="mailto:2323453274@qq.com">📬 邮箱</a>
+      <a href="#">主页</a>
+      <a href="#">时间轴</a>
+      <a href="#">分类</a>
+      <a href="#">标签</a>
+      <a href="https://github.com/QiuDi233" target="_blank">GitHub</a>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="sidebar">
+      <img src="../assets/avatar.jpg" alt="头像">
+      <h2>刘珅凯</h2>
+      <p>人工智能专业 · 本科生</p>
+      <p>重庆大学 · 明月科创实验班</p>
+      <p>研究方向：AI · 机器人 · 控制系统</p>
     </div>
 
-    <p class="wechat-title">📱 微信扫码：</p>
-    <img src="assets/wechat.jpg" alt="微信二维码" class="wechat">
+    <div class="content">
+      <h2>个人简介</h2>
+      <p>
+        我是重庆大学国家卓越工程师学院明月科创实验班2022级本科生，主修人工智能方向。
+        目前聚焦于人工智能与机器人结合方向，研究控制系统与嵌入式智能决策，致力于AI算法在真实机器人平台中的落地。
+      </p>
+
+      <h2>联系方式</h2>
+      <ul>
+        <li><a href="mailto:2323453274@qq.com">📬 邮箱</a></li>
+        <li><a href="../assets/Curriculum_Vitae.pdf" target="_blank">📄 简历</a></li>
+        <li><a href="../images/wechat.jpg" target="_blank">📱 微信二维码</a></li>
+        <li><a href="https://blog.csdn.net/qd1813100174" target="_blank">✍️ 博客</a></li>
+      </ul>
+
+      <div class="tags">
+        <span>人工智能</span>
+        <span>控制系统</span>
+        <span>嵌入式</span>
+        <span>计算机视觉</span>
+        <span>机器人</span>
+        <span>科研训练</span>
+      </div>
+    </div>
   </div>
 </body>
 </html>
