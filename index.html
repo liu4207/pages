@@ -6,125 +6,13 @@
   <title>刘珅凯 | 个人主页</title>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/remixicon@3.4.0/fonts/remixicon.css" rel="stylesheet">
-  <style>
-    body {
-      margin: 0;
-      font-family: 'Noto Sans SC', sans-serif;
-      background-color: #eee;
-      color: #333;
-    }
-    .navbar {
-      background-color: #fff;
-      border-bottom: 1px solid #ddd;
-      padding: 1em 2em;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .navbar .title {
-      font-weight: bold;
-      font-size: 1.2em;
-      cursor: pointer;
-    }
-    .navbar .title img {
-      vertical-align: middle;
-    }
-    .navbar .links a {
-      margin-left: 1.5em;
-      color: #007acc;
-      text-decoration: none;
-      cursor: pointer;
-    }
-    .navbar .links i {
-      margin-right: 4px;
-    }
-    .main {
-      display: flex;
-      max-width: 1200px;
-      margin: 2em auto;
-      padding: 0 1em;
-      gap: 2em;
-    }
-    .sidebar {
-      width: 280px;
-      background: #fff;
-      padding: 1.5em;
-      border-radius: 10px;
-      box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
-    }
-    .sidebar img {
-      width: 100px;
-      height: 100px;
-      border-radius: 50%;
-      display: block;
-      margin: 0 auto 1em;
-    }
-    .sidebar h2, .sidebar p {
-      text-align: center;
-      margin: 0.3em 0;
-    }
-    .sidebar .stat {
-      display: flex;
-      justify-content: space-around;
-      margin-top: 1em;
-      font-size: 0.9em;
-      color: #666;
-    }
-    .content {
-      flex: 1;
-      background: #fff;
-      padding: 2em;
-      border-radius: 10px;
-      box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
-    }
-    .banner img {
-      width: 100%;
-      border-radius: 10px;
-      margin-bottom: 1.5em;
-    }
-    .tags {
-      margin-top: 1em;
-      display: flex;
-      flex-wrap: wrap;
-    }
-    .tags span {
-      background: #e0f0ff;
-      padding: 0.3em 0.6em;
-      border-radius: 5px;
-      margin: 0.2em;
-      font-size: 0.9em;
-    }
-    .contact a {
-      display: block;
-      margin: 0.4em 0;
-      text-decoration: none;
-      color: #007acc;
-    }
-    .rightbar {
-      width: 180px;
-    }
-    .category {
-      background: #fff;
-      padding: 1em;
-      border-radius: 10px;
-      font-size: 0.9em;
-      box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
-    }
-    .category ul {
-      list-style: none;
-      padding: 0;
-    }
-    .category li {
-      margin: 0.5em 0;
-    }
-    .category span {
-      background: #eee;
-      padding: 0.1em 0.4em;
-      font-size: 0.8em;
-      border-radius: 4px;
-      margin-left: 0.3em;
-    }
-  </style>
+  
+    .post-list { margin-top: 2em; }
+    .post { background: #fefefe; border-radius: 8px; padding: 1em 1.5em; margin-bottom: 1.5em; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+    .post h3 { margin-top: 0; }
+    .post h3 a { color: #007acc; text-decoration: none; }
+    .post h3 a:hover { text-decoration: underline; }
+    .post p { margin-bottom: 0.6em; line-height: 1.6em; font-size: 0.95em; color: #444; }
   <script>
     function scrollToTop() {
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -203,8 +91,23 @@
           <li>算法基础 <span>2</span></li>
           <li>科研总结 <span>4</span></li>
         </ul>
-      </div>
-    </div>
+      <h2>最新文章</h2>
+<div class="post-list">
+  <div class="post">
+    <h3><a href="#">从零开发机器人底盘控制系统：RM战队经验总结</a></h3>
+    <p><small>2024-06-01 · 个人项目</small></p>
+    <p>本文详细介绍了我在 RM 战队中独立开发五号机器人底盘的全过程，涉及运动控制、PID调参、电控调试等内容。</p>
   </div>
-</body>
+  <div class="post">
+    <h3><a href="#">ESP32语音助手项目实录：软硬件一体设计</a></h3>
+    <p><small>2024-07-15 · 实习经验</small></p>
+    <p>基于 ESP32 和 ESP-IDF 构建语音交互嵌入式系统，记录从用户需求到产品设计、实现与调试的完整开发过程。</p>
+  </div>
+  <div class="post">
+    <h3><a href="#">如何用大模型打造智能教学助手？FastGPT实战</a></h3>
+    <p><small>2025-03-10 · 人工智能</small></p>
+    <p>以 FastGPT 为核心，构建支持对话问答与知识库的教学 agent，展示 LLM 在教育领域的实践路径。</p>
+  </div>
+</div>
+
 </html>
