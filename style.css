@@ -1,0 +1,51 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f8f8f8;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: #333;
+}
+
+.container {
+  margin-top: 10%;
+}
+
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 0.2em;
+}
+
+.desc {
+  font-size: 1.1em;
+  margin: 1em 0;
+  color: #666;
+}
+
+.links {
+  margin: 1.5em 0;
+}
+
+.links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #007acc;
+  font-size: 1.1em;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+.wechat-title {
+  margin-top: 2em;
+  font-weight: bold;
+}
+
+.wechat {
+  width: 150px;
+  height: auto;
+  margin-top: 0.5em;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
