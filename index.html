@@ -24,11 +24,16 @@
     .navbar .title {
       font-weight: bold;
       font-size: 1.2em;
+      cursor: pointer;
+    }
+    .navbar .title img {
+      vertical-align: middle;
     }
     .navbar .links a {
       margin-left: 1.5em;
       color: #007acc;
       text-decoration: none;
+      cursor: pointer;
     }
     .navbar .links i {
       margin-right: 4px;
@@ -120,14 +125,19 @@
       margin-left: 0.3em;
     }
   </style>
+  <script>
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
 </head>
 <body>
   <div class="navbar">
-    <div class="title">
+    <div class="title" onclick="scrollToTop()">
       <img src="assets/cqu-logo.png" alt="CQU" height="24"> 重庆大学国家卓越工程师学院
     </div>
     <div class="links">
-      <a href="#">主页</a>
+      <a onclick="scrollToTop()">主页</a>
       <a href="#">时间轴</a>
       <a href="#">分类</a>
       <a href="#">标签</a>
