@@ -17,7 +17,8 @@
     .sidebar img { width: 140px; height: 140px; object-fit: cover; border-radius: 50%; margin-bottom: 1em; }
     .sidebar h2 { margin-bottom: 0.3em; }
     .sidebar p { margin: 0.2em 0; color: #666; font-size: 0.95em; }
-    .sidebar .stat { display: flex; justify-content: space-around; font-size: 0.9em; color: #444; margin-top: 1.2em; }
+    .sidebar button { margin-top: 1em; background-color: #007acc; color: white; padding: 0.5em 1em; border: none; border-radius: 8px; cursor: pointer; }
+    .sidebar .icons a { margin: 0 0.4em; font-size: 1.3em; color: #333; text-decoration: none; }
     .content { flex: 1; background: #fff; padding: 2em; border-radius: 10px; box-shadow: 0 0 6px rgba(0, 0, 0, 0.05); }
     .tags { margin-top: 1em; display: flex; flex-wrap: wrap; }
     .tags span { background: #e0f0ff; padding: 0.3em 0.6em; border-radius: 5px; margin: 0.2em; font-size: 0.9em; }
@@ -25,7 +26,8 @@
     .rightbar { width: 200px; }
     .category { background: #fff; padding: 1em; border-radius: 10px; font-size: 0.9em; box-shadow: 0 0 6px rgba(0, 0, 0, 0.05); }
     .category ul { list-style: none; padding: 0; }
-    .category li { margin: 0.5em 0; display: flex; justify-content: space-between; }
+    .category li { margin: 0.5em 0; }
+    .category a { text-decoration: none; color: #333; display: flex; justify-content: space-between; }
     .category span { background: #eee; padding: 0.1em 0.4em; font-size: 0.8em; border-radius: 4px; margin-left: 0.3em; }
     .post-list { margin-top: 2em; }
     .post { background: #fefefe; border-radius: 8px; padding: 1em 1.5em; margin-bottom: 1.5em; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
@@ -33,24 +35,19 @@
     .post h3 a { color: #007acc; text-decoration: none; }
     .post h3 a:hover { text-decoration: underline; }
     .post p { margin-bottom: 0.6em; line-height: 1.6em; font-size: 0.95em; color: #444; }
-</style>
-  <script>
-    function scrollToTop() {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-  </script>
+  </style>
 </head>
 <body>
   <div class="navbar">
-    <div class="title" onclick="scrollToTop()">
-      <img src="assets/cqu-logo.png" alt="CQU" height="24"> 重庆大学国家卓越工程师学院
+    <div class="title" onclick="location.href='index.html'">
+      <img src="assets/cqu-logo.png" alt="CQU"> 重庆大学国家卓越工程师学院
     </div>
     <div class="links">
-      <a onclick="scrollToTop()">主页</a>
-      <a href="#">时间轴</a>
-      <a href="#">分类</a>
-      <a href="#">标签</a>
-      <a href="https://github.com/QiuDi233"><i class="ri-github-fill"></i>GitHub</a>
+      <a href="index.html">主页</a>
+      <a href="timeline.html">时间轴</a>
+      <a href="categories.html">分类</a>
+      <a href="tags.html">标签</a>
+      <a href="https://github.com/QiuDi233"><i class="ri-github-fill"></i> GitHub</a>
     </div>
   </div>
 
@@ -60,10 +57,12 @@
       <h2>刘珅凯</h2>
       <p>人工智能专业 · 本科生</p>
       <p>重庆大学 · 明月科创实验班</p>
-      <div class="stat">
-        <div>文章<br>12</div>
-        <div>分类<br>6</div>
-        <div>标签<br>18</div>
+      <button>关注我</button>
+      <div class="icons">
+        <a href="#"><i class="ri-mail-line"></i></a>
+        <a href="#"><i class="ri-github-line"></i></a>
+        <a href="#"><i class="ri-wechat-line"></i></a>
+        <a href="#"><i class="ri-phone-line"></i></a>
       </div>
     </div>
 
@@ -78,32 +77,20 @@
       </ul>
       <p><strong>技能特长：</strong> 熟悉嵌入式、PCB、电控与AI系统融合；雅思7.5，英语能力优秀。</p>
 
-      <h2>联系方式</h2>
-      <div class="contact">
-        <a href="mailto:2323453274@qq.com">📬 邮箱</a>
-        <a href="assets/Curriculum_Vitae.pdf" target="_blank">📄 简历</a>
-        <a href="images/wechat.jpg" target="_blank">📱 微信二维码</a>
-        <a href="https://blog.csdn.net/qd1813100174" target="_blank">✍️ 博客</a>
-      </div>
-
-      <div class="tags">
-        <span>人工智能</span><span>控制系统</span><span>嵌入式</span><span>计算机视觉</span><span>机器人</span><span>科研训练</span>
-      </div>
-
       <h2>最新文章</h2>
       <div class="post-list">
         <div class="post">
-          <h3><a href="#">从零开发机器人底盘控制系统：RM战队经验总结</a></h3>
+          <h3><a href="article-rm.html">从零开发机器人底盘控制系统：RM战队经验总结</a></h3>
           <p><small>2024-06-01 · 个人项目</small></p>
           <p>我在RM战队独立开发机器人底盘，完整实现运动控制、PID调参、编码器读取和传感器融合。</p>
         </div>
         <div class="post">
-          <h3><a href="#">ESP32语音助手项目实录：软硬件一体设计</a></h3>
+          <h3><a href="article-esp32.html">ESP32语音助手项目实录：软硬件一体设计</a></h3>
           <p><small>2024-07-15 · 实习经验</small></p>
           <p>记录从语音助手构想到ESP-IDF开发、语音模块调试与PCB制板，完整产品落地过程。</p>
         </div>
         <div class="post">
-          <h3><a href="#">如何用大模型打造教学助手？FastGPT实战</a></h3>
+          <h3><a href="article-agent.html">如何用大模型打造教学助手？FastGPT实战</a></h3>
           <p><small>2025-03-10 · 人工智能</small></p>
           <p>介绍使用FastGPT搭建问答系统和知识库，构建重庆大学教学场景智能Agent。</p>
         </div>
@@ -112,13 +99,13 @@
 
     <div class="rightbar">
       <div class="category">
-        <h3>分类</h3>
+        <h3>分类导航</h3>
         <ul>
-          <li>About LSK <span>2</span></li>
-          <li>个人项目 <span>3</span></li>
-          <li>控制理论学习 <span>2</span></li>
-          <li>算法基础 <span>2</span></li>
-          <li>科研总结 <span>4</span></li>
+          <li><a href="category-project.html">个人项目 <span>4</span></a></li>
+          <li><a href="category-ai.html">人工智能 <span>3</span></a></li>
+          <li><a href="category-control.html">控制理论 <span>2</span></a></li>
+          <li><a href="category-lab.html">科研总结 <span>5</span></a></li>
+          <li><a href="category-embed.html">嵌入式系统 <span>2</span></a></li>
         </ul>
       </div>
     </div>
